@@ -538,6 +538,13 @@
       "repo": "https://github.com/craffel/pretty-midi"
     },
     {
+      "name": "Producer MCP",
+      "category": "api",
+      "desc": "Python MCP client for separating vocal and instrumental stems and retrieving asynchronous results through a metered audio API.",
+      "url": null,
+      "repo": "https://github.com/AceDataCloud/ProducerMCP"
+    },
+    {
       "name": "psnd",
       "category": "music-programming",
       "desc": "A polyglot editor & REPL for music programming languages.",
