@@ -4,7 +4,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
-This list contains **120** projects across **38** categories.
+This list contains **121** projects across **38** categories.
 
 *Last updated: 2026-11-02*
 
@@ -83,6 +83,8 @@ This list contains **120** projects across **38** categories.
 
 
 ## Api
+
+- **[Producer MCP](https://github.com/AceDataCloud/ProducerMCP)** - Python MCP client for separating vocal and instrumental stems and retrieving asynchronous results through a metered audio API.
 
 - **[spotipy](https://github.com/spotipy-dev/spotipy)** - A light weight Python library for the Spotify Web API.
 
