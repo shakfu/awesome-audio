@@ -879,6 +879,13 @@
       "desc": "Python audio signal processing library",
       "url": null,
       "repo": "https://github.com/ronnyandersson/zignal"
+    },
+    {
+      "name": "HushTake",
+      "category": "speech",
+      "desc": "Offline browser app that removes room noise and evens out speaker levels in speech recordings",
+      "url": "https://unik333.github.io/HushTake/",
+      "repo": "https://github.com/unik333/HushTake"
     }
   ]
 }
