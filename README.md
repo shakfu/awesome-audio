@@ -328,6 +328,7 @@ This list contains **120** projects across **38** categories.
 
 ## Speech
 
+- **[HushTake](https://unik333.github.io/HushTake/)** - Offline browser app that removes room noise and evens out speaker levels in speech recordings
 - **[macos_speech](https://pypi.org/project/macos-speech/)** - Leverage the macOS builtin speech synthesis directly in python
 
 
