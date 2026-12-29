@@ -4,7 +4,7 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
-This list contains **120** projects across **38** categories.
+This list contains **121** projects across **38** categories.
 
 *Last updated: 2026-11-02*
 
@@ -327,6 +327,8 @@ This list contains **120** projects across **38** categories.
 
 
 ## Speech
+
+- **[AudioSmith](https://actnow.dev/audiosmith)** - Open-source Mac app for text to speech, voice cloning, audiobooks, video dubbing and transcription with local MLX models
 
 - **[macos_speech](https://pypi.org/project/macos-speech/)** - Leverage the macOS builtin speech synthesis directly in python
 
