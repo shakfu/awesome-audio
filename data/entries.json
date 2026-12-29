@@ -90,6 +90,13 @@
       "repo": "https://github.com/iver56/audiomentations"
     },
     {
+      "name": "AudioSmith",
+      "category": "speech",
+      "desc": "Open-source Mac app for text to speech, voice cloning, audiobooks, video dubbing and transcription with local MLX models",
+      "url": "https://actnow.dev/audiosmith",
+      "repo": "https://github.com/hehehai/AudioSmith"
+    },
+    {
       "name": "auditok",
       "category": "analysis",
       "desc": "An audio/acoustic activity detection and audio segmentation tool.",
