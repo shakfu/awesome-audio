@@ -4,9 +4,9 @@
 
 [![License: CC0-1.0](https://img.shields.io/badge/License-CC0_1.0-lightgrey.svg)](http://creativecommons.org/publicdomain/zero/1.0/)
 
-This list contains **120** projects across **38** categories.
+This list contains **121** projects across **38** categories.
 
-*Last updated: 2026-11-02*
+*Last updated: 2027-01-03*
 
 ## Contents
 
@@ -61,6 +61,8 @@ This list contains **120** projects across **38** categories.
 ## Algorithmic Music
 
 - **[ch0p1n](https://flujoo.github.io/en/my-approach-to-automatic-musical-composition)** - Python package for automatic musical composition.
+
+- **[gitphony](https://forrestsweet.github.io/gitphony/)** - Browser studio and CLI that turn a Git repository's commit history into deterministic stereo music.
 
 
 ## Analysis
