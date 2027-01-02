@@ -293,6 +293,13 @@
       "repo": "https://github.com/shakfu/gen-dsp"
     },
     {
+      "name": "gitphony",
+      "category": "algorithmic-music",
+      "desc": "Browser studio and CLI that turn a Git repository's commit history into deterministic stereo music.",
+      "url": "https://forrestsweet.github.io/gitphony/",
+      "repo": "https://github.com/forrestsweet/gitphony"
+    },
+    {
       "name": "glicol",
       "category": "livecoding",
       "desc": "A graph-oriented live coding language written in Rust.",
